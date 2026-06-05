@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependencies
+node_modules
+Frontend/node_modules
+sequelizeback/node_modules
+
+# Build output
+dist
+dist-ssr
+Frontend/dist
+
+# Environment files
+.env
+.env.*
+!.env.example
+sequelizeback/.env
+sequelizeback/.env.*
+!sequelizeback/.env.example
+Frontend/.env
+Frontend/.env.*
+!Frontend/.env.example
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
